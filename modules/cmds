@@ -4,7 +4,7 @@
 
  programs.bash.shellAliases = {
     
-    jbox = "sudo nvim /etc/nixos/${config.networking.hostName}/jbox.nix";
+    ${config.networking.hostName} = "sudo nvim /etc/nixos/${config.networking.hostName}/jbox.nix";
     
     build = "sudo nixos-rebuild switch";
     
