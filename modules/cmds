@@ -8,7 +8,7 @@
     
     build = "sudo nixos-rebuild switch";
     
-    jhome = "sudo nvim /etc/nixos/jbox/home.nix";
+    jhome = "sudo nvim /etc/nixos/${config.networking.hostName}/home.nix";
     
     jflake = "sudo nvim /etc/nixos/flake.nix";
     
