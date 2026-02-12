@@ -22,7 +22,7 @@
     
     clean = "sudo nix-collect-garbage -d";
     
-    apps = "sudo nvim /etc/nixos/jbox/apps.nix";
+    apps = "sudo nvim /etc/nixos/modules/apps.nix";
     
     startup = "sudo nvim /etc/nixos/jbox/startup.nix";
     
@@ -36,7 +36,7 @@
 
     jssh = "ssh admin@knocker-ssh.playit.plus -p 32911";
 
-    cmds = "sudo nvim /etc/nixos/jbox/alias.nix";
+    cmds = "sudo nvim /etc/nixos/modules/cmds.nix";
 
     nix-sync = "sudo /etc/nixos/apps/nix-sync";
   };
