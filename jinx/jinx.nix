@@ -3,9 +3,9 @@
   imports =
     [
       ./hardware-configuration.nix
-      ../apps.nix
+      ../modules/apps.nix
       ./startup.nix
-      ./alias.nix
+      ../modules/cmds.nix
       inputs.home-manager.nixosModules.default
     ];
   
