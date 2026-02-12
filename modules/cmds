@@ -29,7 +29,11 @@
     files = "sftp -P 32911 admin@knocker-ssh.playit.plus";
     
     jphone = "bluetoothctl connect A0:0C:E2:7C:97:3C";
+
+    jphone-off = "bluetoothctl disconnect A0:0C:E2:7C:97:3C";
     
+    jcal = "ikhal";
+
     jssh = "ssh admin@knocker-ssh.playit.plus -p 32911";
 
     cmds = "sudo nvim /etc/nixos/jbox/alias.nix";
