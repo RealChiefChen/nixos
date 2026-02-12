@@ -165,7 +165,7 @@
         format = " ⏻ ";
         tooltip = false;
         menu = "on-click";
-        menu-file = "/etc/nixos/power_menu.xml";
+        menu-file = "/etc/nixos/jinx/power_menu.xml";
         menu-actions = {
           "shutdown" = "systemctl poweroff";
           "reboot" = "reboot";

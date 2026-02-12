@@ -24,7 +24,12 @@
       "$screenshot2" = "grimshot save area ~/Pictures/Screenshots/$(date +'screenshot_%Y-%m-%d-%H%M%S.png')";
 
 
-      exec-once = "waybar";
+      exec-once = [
+        "waybar"
+	"${pkgs.swww}/bin/swww-daemon"
+        "${pkgs.swww}/bin/swww img /etc/nixos/wallpapers/wallpaper1 --transition-type none"
+      ];
+      
       exec = [
         "gsettings set org.gnome.desktop.interface color-scheme 'prefer-dark'"
         "gsettings set org.gnome.desktop.interface gtk-theme 'adw-gtk3'"
@@ -41,16 +46,7 @@
         gaps_out = 4;
         border_size = 3;
 
-        # GREEN/BLUE
-        #col.active_border = rgba(00FF00FF) rgba(0000FFFF) 45deg
-    
-        #PINK/PURPLE
-        #col.active_border = rgba(FF8A9DFF) rgba(800080FF) 45deg
-
-        #BLUE
-        #"col.active_border" = "rgba(0000CCFF) 45deg";
-
-        #PURPLE
+	# Purple
         "col.active_border" = "rgba(800080FF) 45deg";
     
         "col.inactive_border" = "rgba(595959aa)";
@@ -238,10 +234,10 @@
       
       "windowrule" = [
         # Ignore maximize requests from apps. You'll probably like this.
-        "suppressevent maximize, class:.*"
+        #"suppressevent maximize, class:.*"
 
         # Fix some dragging issues with XWayland
-        "nofocus,class:^$,title:^$,xwayland:1,floating:1,fullscreen:0,pinned:0"
+        #"nofocus,class:^$,title:^$,xwayland:1,floating:1,fullscreen:0,pinned:0"
       ];
   
     };

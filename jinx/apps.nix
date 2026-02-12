@@ -3,9 +3,10 @@
 {
 
   environment.systemPackages = with pkgs; [
+  	obs-studio
+  	fzf
 	yazi
 	kitty
-	foot
 	neovim
 	tmux
 	discord
@@ -32,7 +33,6 @@
 	brightnessctl
 	kdePackages.dolphin
 	retroarch-free
-  	evince
 	wev
 	sway-contrib.grimshot
 	cool-retro-term
@@ -46,6 +46,7 @@
 	dunst
 	libnotify
 	khal
+	papers
   ];
 
 }
