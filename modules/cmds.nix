@@ -4,17 +4,17 @@
 
  programs.bash.shellAliases = {
     
-    ${config.networking.hostName} = "sudo nvim /etc/nixos/${config.networking.hostName}/jbox.nix";
+    ${config.networking.hostName} = "sudo nvim /etc/nixos/hosts/${config.networking.hostName}/${config.networking.hostName}.nix";
     
     build = "sudo nixos-rebuild switch";
     
-    jhome = "sudo nvim /etc/nixos/${config.networking.hostName}/home.nix";
+    jhome = "sudo nvim /etc/nixos/hosts/${config.networking.hostName}/home.nix";
     
     jflake = "sudo nvim /etc/nixos/flake.nix";
     
-    jhypr = "sudo nvim /etc/nixos/${config.networking.hostName}/hyprland.nix";
+    jhypr = "sudo nvim /etc/nixos/modules/${config.networking.hostName}/hyprland.nix";
     
-    jbar = "sudo nvim /etc/nixos/${config.networking.hostName}/waybar.nix";
+    jbar = "sudo nvim /etc/nixos/modules/${config.networking.hostName}/waybar.nix";
     
     fix-nixos = "sudo systemctl reset-failed && sudo systemctl stop nixos-rebuild-switch-to-configuration.service && sudo systemctl daemon-reload";
     
@@ -22,7 +22,7 @@
     
     apps = "sudo nvim /etc/nixos/modules/apps.nix";
     
-    startup = "sudo nvim /etc/nixos/${config.networking.hostName}/startup.nix";
+    startup = "sudo nvim /etc/nixos/modules/startup.nix";
     
     files = "sftp -P 32911 admin@knocker-ssh.playit.plus";
     

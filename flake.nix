@@ -1,14 +1,3 @@
-/*
-
-   ====================AYO DUMMY REMBER THIS====================
-	For new NixOS installs you need to change:
-	"Jinx = nixpkgs.lib.nixosSystem" -> "nixos = nixpkgs.lib.nixosSystem"
-	This is because a fresh install will not be named Jinx until a restart happens.
-	Which doesn't help when you cannot rename configuration.nix because flake.nix is looking for a system named Jinx
-	...which you need to restart your mahcine to fix...
-	So rename it to nixos -> reboot -> re-rename it to Jinx -> DONE!
-
-*/
 {
   description = "Nixos config flake";
 
@@ -41,7 +30,7 @@
         specialArgs = { inherit inputs; };
       
         modules = [
-          jbox/jbox.nix
+          ./hosts/jbox/jbox.nix
         ];
       };
       
@@ -50,7 +39,7 @@
         specialArgs = { inherit inputs; };
       
         modules = [
-          ./jinx/jinx.nix
+          ./hosts/jinx/jinx.nix
         ];
       };
     

@@ -18,8 +18,8 @@
 	cmatrix
 	cava
 	git
-    vlc
-    xclicker
+        vlc
+        xclicker
 	obs-studio
 	ffmpeg
 	yt-dlp
@@ -49,7 +49,7 @@
 	libnotify
 	qemu_kvm
 	qemu
-    virt-manager
+        virt-manager
 	uv
 	blender
 	shotcut
@@ -59,7 +59,8 @@
   	fzf	
 	khal
 	papers
-	
+	tree
+
   ];
 
 }
