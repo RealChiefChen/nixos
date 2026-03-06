@@ -169,7 +169,6 @@
         "$mainMod, X, exec, $screenshot2"
         "$mainMod, B, exec, obsidian"
         "$mainMod, G, exec, gedit"
-        "$mainMod, R, exec, retroarch"
 
         "$mainMod, left, movefocus, l"
         "$mainMod, right, movefocus, r"

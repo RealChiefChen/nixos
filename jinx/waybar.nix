@@ -29,6 +29,7 @@
         "pulseaudio"
         "temperature" 
         "network"
+	"custom/vpn"
         "cpu"
         "memory"
         "battery"
@@ -105,13 +106,20 @@
       network = {
         "rotate" = 0;
         "format-ethernet" = " ";
-        "format-linked" = " {ifname} (No IP)";
+        "format-linked" = "  (linked)";
         "format-disconnected" = "󰖪 ";
         "interval" = 2;
 	"tooltip" = false;
 	"format-wifi" = " {signalStrength}%";
       };
 
+      "custom/vpn" = {
+        "interval" = 1;
+        "format" = "VPN {}";
+        "exec" = "ip add show | grep -qF proton0 && echo ON || echo OFF";
+        "tooltip" = false;
+        "on-click" = "protonvpn-app";
+      };
 
       "cava#left" = {
         framerate = 30;
@@ -327,6 +335,12 @@
 	}
 
 	#network {
+	    background: @background;
+	    border-bottom: 2px solid @border;
+	    padding: 5px;
+	}
+
+	#custom-vpn { 
 	    background: @background;
 	    border-bottom: 2px solid @border;
 	    padding: 5px;
